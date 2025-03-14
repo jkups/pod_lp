@@ -1,0 +1,42 @@
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: { sans: ['Outfit', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+      colors: {
+        ink: '#14142b',
+        cream: '#fff8f0',
+        brand: { DEFAULT: '#2d5bff', dark: '#1d3fd1', soft: '#e8edff' },
+        coral: '#ff5c7a',
+        sun: '#ffc933',
+        mint: '#3ddc97',
+        lilac: '#c9b8ff',
+      },
+      keyframes: {
+        float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-14px)' } },
+        marquee: { to: { transform: 'translateX(-50%)' } },
+        blob: { '0%,100%': { transform: 'translate(0,0) scale(1)' }, '33%': { transform: 'translate(30px,-40px) scale(1.1)' }, '66%': { transform: 'translate(-20px,20px) scale(.95)' } },
+        wiggle: { '0%,100%': { transform: 'rotate(-4deg)' }, '50%': { transform: 'rotate(4deg)' } },
+        pop: { '0%': { transform: 'scale(.6)', opacity: '0' }, '70%': { transform: 'scale(1.08)' }, '100%': { transform: 'scale(1)', opacity: '1' } },
+        draw: { '0%': { strokeDashoffset: '240' }, '60%,100%': { strokeDashoffset: '0' } },
+        slide: { '0%': { transform: 'translateX(-4px)', opacity: '0' }, '100%': { transform: 'translateX(0)', opacity: '1' } },
+        blink: { '50%': { opacity: '0' } },
+        queue: { '0%': { transform: 'translateX(0)' }, '100%': { transform: 'translateX(100%)' } },
+        progress: { from: { transform: 'scaleX(0)' }, to: { transform: 'scaleX(1)' } },
+      },
+      animation: {
+        float: 'float 6s ease-in-out infinite',
+        'float-slow': 'float 9s ease-in-out infinite',
+        marquee: 'marquee 38s linear infinite',
+        'marquee-rev': 'marquee 52s linear infinite reverse',
+        blob: 'blob 16s ease-in-out infinite',
+        wiggle: 'wiggle 2.4s ease-in-out infinite',
+        pop: 'pop .5s cubic-bezier(.34,1.56,.64,1) both',
+        draw: 'draw 3.5s ease-in-out infinite',
+        slide: 'slide .4s ease-out both',
+        blink: 'blink 1s steps(1) infinite',
+        queue: 'queue 2.2s linear infinite',
+        progress: 'progress 7s linear both',
+      },
+    },
+  },
+};
